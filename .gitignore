@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Backup database (hasil pg_dump)
+backups/
+*.dump
+
+# Build / test output
+coverage/
+dist/

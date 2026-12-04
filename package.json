@@ -1,5 +1,28 @@
 {
   "name": "longroad",
   "version": "1.0.0",
-  "private": true
+  "private": true,
+  "description": "This website created for roadmap.sh, especially frontend development projects. You can see all my projects for roadmap.sh frontend here. There is a list you can explore here.",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AchrafIbrahim/LONGROAD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AchrafIbrahim/LONGROAD/issues"
+  },
+  "homepage": "https://github.com/AchrafIbrahim/LONGROAD#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.1"
+  }
 }
