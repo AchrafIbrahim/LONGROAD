@@ -5,7 +5,9 @@
   "description": "This website created for roadmap.sh, especially frontend development projects. You can see all my projects for roadmap.sh frontend here. There is a list you can explore here.",
   "main": "tailwind.config.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env server/index.js",
+    "dev": "node --watch --env-file=.env server/index.js"
   },
   "repository": {
     "type": "git",
