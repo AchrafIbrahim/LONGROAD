@@ -7,6 +7,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -375,6 +376,20 @@ main {
   gap: 50px;
 }
 
+.projects-card-desc-title h2 {
+  text-transform: uppercase;
+}
+
+.projects-message {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+a.btn {
+  text-decoration: none;
+  display: inline-block;
+}
+
 .projects-card {
   width: 100%;
   display: flex;
@@ -685,6 +700,7 @@ body.modal-open {
 
   .btn {
     width: 100%;
+    text-align: center;
   }
 
   .footer-container {

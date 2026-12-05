@@ -11,7 +11,25 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const HOST = process.env.HOST || "127.0.0.1";
 
-app.use(helmet());
+const strictHelmet = helmet();
+
+const projectsHelmet = helmet({
+  contentSecurityPolicy: {
+    directives: {
+      ...helmet.contentSecurityPolicy.getDefaultDirectives(),
+      "script-src": ["'self'", "'unsafe-inline'", "https://cdn.tailwindcss.com"],
+      "script-src-attr": ["'unsafe-inline'"],
+      "img-src": ["'self'", "data:", "https:"],
+    },
+  },
+});
+
+app.use((req, res, next) => {
+  if (req.path.startsWith("/projects/")) {
+    return projectsHelmet(req, res, next);
+  }
+  return strictHelmet(req, res, next);
+});
 
 app.use(
   "/api",
