@@ -23,6 +23,7 @@ https://longroad.onrender.com
 11. [Beginner] Age Calculator, https://roadmap.sh/projects/age-calculator
 12. [Beginner] Flashcard, https://roadmap.sh/projects/flash-cards
 13. [Beginner] Pricing Comparison Table, https://roadmap.sh/projects/pricing-comparison-table
+14. [Intermediate] Weather Web App, https://roadmap.sh/projects/weather-app
 
 
 ## Where to find the projects?
@@ -35,5 +36,8 @@ In this repository, open folder projects, there you can see all roadmap.sh front
 - JavaScript (DOM Manipulation)
 - Online DB: Neon
 - Web Service: Render
+
+## Live Demo for Intermediate Projects
+Weather Web App: https://longroad.onrender.com
 
 
