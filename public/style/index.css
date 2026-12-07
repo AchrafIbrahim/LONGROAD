@@ -86,11 +86,11 @@ footer {
   padding: 10px 20px;
   border-radius: 12px;
   gap: 10px;
+  transition: transform 0.3s ease;
 }
 
 .btn:hover {
   transform: translateY(-5px);
-  transition: transform 0.3s ease;
 }
 
 .btn-primary {
@@ -374,6 +374,60 @@ main {
   justify-content: center;
   align-items: center;
   gap: 50px;
+  scroll-margin-top: 100px;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-block: 2rem;
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.pagination:empty {
+  display: none;
+}
+
+.pagination-info {
+  width: 100%;
+  margin: 0 0 0.25rem;
+  text-align: center;
+}
+
+.pagination-btn {
+  min-width: 46px;
+  padding: 10px 14px;
+  font: inherit;
+  color: #231f20;
+  cursor: pointer;
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.pagination-btn.is-current {
+  color: #fff;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-btn:disabled:hover {
+  transform: none;
+}
+
+.pagination-btn:focus-visible {
+  outline: 3px solid #231f20;
+  outline-offset: 2px;
+}
+
+.pagination-ellipsis {
+  padding: 0 0.25rem;
 }
 
 .projects-card-desc-title h2 {
@@ -387,7 +441,7 @@ main {
 
 a.btn {
   text-decoration: none;
-  display: inline-block;
+  color: inherit;
 }
 
 .projects-card {
@@ -698,9 +752,19 @@ body.modal-open {
     gap: 10px;
   }
 
-  .btn {
+  .projects-card-desc-button .btn {
     width: 100%;
     text-align: center;
+  }
+
+  .pagination .pagination-btn {
+    width: auto;
+    flex: 0 0 auto;
+    height: 40px;
+    min-width: 40px;
+    padding: 6px 12px;
+    font-size: 0.875rem;
+    border-radius: 10px;
   }
 
   .footer-container {
