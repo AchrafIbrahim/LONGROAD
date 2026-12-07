@@ -6,7 +6,7 @@ This website created for roadmap.sh, especially frontend development projects. Y
 
 ### Live Link
 Link for this website
-https://longroad.ibrahaji01.workers.dev/
+https://longroad.onrender.com
 
 ### Roadmap.sh Link
 
@@ -29,20 +29,11 @@ https://longroad.ibrahaji01.workers.dev/
 
 In this repository, open folder projects, there you can see all roadmap.sh frontend projects
 
-
-## 🛠️ How to Run Locally
-
-If you want to run this project on your local machine:
-
-1. Clone this repository:
-   `git clone https://github.com/AchrafIbrahim/LONGROAD.git`
-2. Open the project folder.
-3. Double-click `index.html` to open it in your browser. 
-   *(Alternatively, open it with VS Code Live Server).*
-
 ## 🧰 Technologies Used
 - HTML5 (Semantic tags)
 - CSS3 (Flexbox, Grid, CSS Variables, Tailwind)
 - JavaScript (DOM Manipulation)
+- Online DB: Neon
+- Web Service: Render
 
 
